@@ -4,8 +4,6 @@
 - 📚 I studied Mechanical Engineering (BS) and Engineering Management (MS)
 - 📫 You can reach me by:
   - Email: arcasoy1@gmail.com
-  - Discord: [AX#0709](https://discord.com/users/166055639322329088)
-- ⚡ Fun fact: I code to jazz & classical
 
 <!--
 **arcasoy/arcasoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
