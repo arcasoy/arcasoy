@@ -1,6 +1,6 @@
 ### alexander arcasoy
 
-software engineer @ motif<br>
+sr. software engineer @ motif<br>
 mechanical engineering bs · engineering management ms<br>
 northeastern university
 
