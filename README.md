@@ -1,7 +1,7 @@
-### alexander arcasoy
+### Alexander Arcasoy
 
-sr. software engineer @ motif<br>
-mechanical engineering bs · engineering management ms<br>
-northeastern university
+Sr. Software Engineer @ Motif<br>
+Mechanical Engineering B.S. · Engineering Management M.S.<br>
+Northeastern University
 
 [alexarcasoy.com](https://alexarcasoy.com) · arcasoy1@gmail.com
